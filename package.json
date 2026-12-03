@@ -41,14 +41,14 @@
     "wrangler": "4.168.0"
   },
   "dependencies": {
-    "mediabunny": "1.66.4"
+    "mediabunny": "1.66.5"
   },
   "overrides": {
     "miniflare": {
-      "ws": "8.23.0"
+      "ws": "8.23.1"
     }
   },
   "engines": {
-    "node": ">=26.13.1"
+    "node": ">=26.14.0"
   }
 }

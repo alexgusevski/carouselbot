@@ -7,4 +7,5 @@
 /share / 302
 
 # Keep video imports working for editor tabs opened before the MediaBunny update.
-/assets/mediabunny-1.65.0.min.mjs /assets/mediabunny-1.66.4.min.mjs 302
+/assets/mediabunny-1.65.0.min.mjs /assets/mediabunny-1.66.5.min.mjs 302
+/assets/mediabunny-1.66.4.min.mjs /assets/mediabunny-1.66.5.min.mjs 302

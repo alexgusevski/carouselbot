@@ -179,7 +179,8 @@ test("the static build ships SEO files and a real 404 instead of SPA soft 404s",
     "/folders/* / 200",
     "/share/* / 302",
     "/share / 302",
-    "/assets/mediabunny-1.65.0.min.mjs /assets/mediabunny-1.66.4.min.mjs 302",
+    "/assets/mediabunny-1.65.0.min.mjs /assets/mediabunny-1.66.5.min.mjs 302",
+    "/assets/mediabunny-1.66.4.min.mjs /assets/mediabunny-1.66.5.min.mjs 302",
   ]);
   assert.match(await readFile(join(root, "dist", "index.html"), "utf8"), /<link rel="canonical" href="https:\/\/carousel\.bot" \/>/);
 });
