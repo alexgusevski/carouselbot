@@ -174,7 +174,13 @@ test("the static build ships SEO files and a real 404 instead of SPA soft 404s",
   assert.match(await readFile(join(root, "dist", "404.html"), "utf8"), /Page not found/);
   const redirects = (await readFile(join(root, "dist", "_redirects"), "utf8"))
     .split("\n").map((line) => line.trim()).filter((line) => line && !line.startsWith("#"));
-  assert.deepEqual(redirects, ["/projects/* / 200", "/folders/* / 200", "/share/* / 302", "/share / 302"]);
+  assert.deepEqual(redirects, [
+    "/projects/* / 200",
+    "/folders/* / 200",
+    "/share/* / 302",
+    "/share / 302",
+    "/assets/mediabunny-1.65.0.min.mjs /assets/mediabunny-1.66.4.min.mjs 302",
+  ]);
   assert.match(await readFile(join(root, "dist", "index.html"), "utf8"), /<link rel="canonical" href="https:\/\/carousel\.bot" \/>/);
 });
 
