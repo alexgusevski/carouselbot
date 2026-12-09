@@ -38,7 +38,7 @@
   },
   "devDependencies": {
     "@modelcontextprotocol/client": "2.4.0",
-    "wrangler": "4.156.0"
+    "wrangler": "4.170.0"
   },
   "dependencies": {
     "mediabunny": "1.65.0"
