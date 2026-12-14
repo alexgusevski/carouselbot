@@ -37,11 +37,11 @@
     "deploy": "node scripts/deploy.mjs"
   },
   "devDependencies": {
-    "@modelcontextprotocol/client": "2.4.0",
-    "wrangler": "4.170.0"
+    "@modelcontextprotocol/client": "2.5.0",
+    "wrangler": "4.173.1"
   },
   "dependencies": {
-    "mediabunny": "1.65.0"
+    "mediabunny": "1.66.7"
   },
   "engines": {
     "node": ">=26"
